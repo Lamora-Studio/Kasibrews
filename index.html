@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kasi Brews | Coffee Shop in Johannesburg</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background:#FFF8F0; color:#2B1D14; }
+.top-banner { background:#FF6B00; color:white; text-align:center; padding:10px 16px; font-size:14px; font-weight:bold; position:sticky; top:0; z-index:100; }
+.top-banner a { color:white; text-decoration:underline; }
+header { display:flex; justify-content:space-between; align-items:center; padding:18px 24px; background:#2B1D14; color:white; position:sticky; top:38px; }
+header h1 { font-size:22px; letter-spacing:2px; }
+header h1 span { color:#E8B88A; }
+nav a { color:white; text-decoration:none; margin-left:16px; font-size:14px; }
+.hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200'); background-size:cover; background-position:center; height:420px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:white; padding:20px; }
+.hero h2 { font-size:38px; margin-bottom:10px; }
+.hero p { font-size:17px; margin-bottom:20px; max-width:500px; }
+.btn { background:#E8B88A; color:#2B1D14; padding:14px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:16px; }
+.section { padding:36px 22px; max-width:800px; margin:auto; }
+.section h3 { font-size:26px; margin-bottom:6px; }
+.section p { color:#666; margin-bottom:18px; }
+.menu-item { display:flex; justify-content:space-between; background:white; padding:16px; border-radius:14px; margin-bottom:12px; box-shadow:0 2px 10px rgba(0,0,0,0.05); position:relative; }
+.menu-item b { font-size:17px; }
+.menu-item span { color:#B07A45; font-weight:bold; }
+.badge { background:#FF6B00; color:white; font-size:11px; padding:4px 8px; border-radius:20px; margin-left:6px; vertical-align:middle; }
+.gallery { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.gallery img { width:100%; height:160px; object-fit:cover; border-radius:14px; }
+.about { background:#2B1D14; color:white; border-radius:20px; padding:24px; }
+.about p { color:#ddd; }
+.form input, .form select { width:100%; padding:14px; margin-bottom:12px; border:1px solid #ddd; border-radius:12px; font-size:15px; }
+.form button { width:100%; padding:15px; background:#2B1D14; color:white; border:none; border-radius:30px; font-size:16px; font-weight:bold; }
+footer { text-align:center; padding:24px; font-size:13px; color:#888; }
+.whatsapp { position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:14px 18px; border-radius:30px; text-decoration:none; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<div class="top-banner">🔥 TODAY ONLY: Buy 1 Cappuccino, Get 1 FREE! <a href="#book">Claim It →</a></div>
+
+<header>
+  <h1>KASI <span>BREWS</span></h1>
+  <nav><a href="#menu">Menu</a><a href="#about">About</a><a href="#book">Book</a></nav>
+</header>
+
+<div class="hero">
+  <h2>Good Coffee. Good Vibes. Good People.</h2>
+  <p>Your favourite coffee shop in Johannesburg. Freshly brewed, every single day.</p>
+  <a class="btn" href="#menu">View Our Menu ☕</a>
+</div>
+
+<div class="section" id="menu">
+  <h3>Our Menu</h3>
+  <p>Real prices. Real flavour. Made with love.</p>
+  <div class="menu-item"><div><b>Cappuccino <span class="badge">⭐ BEST SELLER</span></b><br><small>Espresso + steamed milk + foam</small></div><span>R35</span></div>
+  <div class="menu-item"><div><b>Latte</b><br><small>Smooth, creamy, perfect</small></div><span>R40</span></div>
+  <div class="menu-item"><div><b>Americano</b><br><small>Strong & bold</small></div><span>R30</span></div>
+  <div class="menu-item"><div><b>Mocha</b><br><small>Coffee + chocolate = happiness</small></div><span>R45</span></div>
+  <div class="menu-item"><div><b>Butter Croissant</b><br><small>Fresh from the oven</small></div><span>R28</span></div>
+</div>
+
+<div class="section">
+  <h3>Inside Kasi Brews</h3>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800">
+    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800">
+    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800">
+  </div>
+</div>
+
+<div class="section" id="about">
+  <div class="about">
+    <h3>Our Story</h3><br>
+    <p>Kasi Brews started in Soweto with one coffee machine and a big dream. Now we serve the best coffee in Johannesburg — made by locals, for locals.</p>
+    <p>📍 123 Vilakazi Street, Soweto<br>🕒 Mon - Sat: 7am - 6pm | Sun: 8am - 4pm<br>📞 071 123 4567</p>
+  </div>
+</div>
+
+<div class="section" id="book">
+  <h3>Book A Table</h3>
+  <p>Fill in this form and we will confirm on WhatsApp.</p>
+  <form class="form" onsubmit="alert('Thank you! We will confirm your booking on WhatsApp.'); return false;">
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Your WhatsApp Number" required>
+    <select><option>2 People</option><option>4 People</option><option>6+ People</option></select>
+    <button type="submit">Book My Table →</button>
+  </form>
+</div>
+
+<footer>
+  Made with love by La Mora Studios ✨<br>
+  © 2026 Kasi Brews. All rights reserved.
+</footer>
+
+<a class="whatsapp" href="https://wa.me/27711234567">WhatsApp Us 💬</a>
+
+</body>
+</html>
